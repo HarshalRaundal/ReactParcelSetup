@@ -1,0 +1,56 @@
+body {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  padding-top: 50px;
+}
+
+.posts-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+
+.post-card {
+  max-width: 375px;
+  min-height: 250px;
+  border-radius: 14px;
+  box-shadow: 0px 1px 1px 1px rgba(210, 210, 214, 1);
+  padding: 25px;
+}
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.app-icon {
+  display: block;
+  background-color: bisque;
+  height: 45px;
+  width: 45px;
+  border-radius: 50%;
+  margin: 10px 0;
+}
+
+.save-post {
+  min-width: 80px;
+  padding: 10px;
+  border-radius: 6px;
+  background: none;
+  border: 1px #eeeeee solid;
+  cursor: pointer;
+}
+
+.post-user {
+  margin: 14px 0;
+  font-size: 18px;
+}
+.post-title {
+  font-size: 24px;
+}
+
+.post-description {
+  font-size: 12px;
+}
